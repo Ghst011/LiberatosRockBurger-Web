@@ -1,6 +1,6 @@
-# Liberatos Rock & Burger · Sitio web (demo)
+# Liberatos Rock & Burger · Sitio web 
 
-Sitio de demostración para una hamburguesería real de Comas, Lima. Proyecto de portafolio hecho con **React 19 + TypeScript + Vite + Tailwind CSS v4 + Motion + Zustand**.
+Sitio de demostración para una hamburguesería de Comas, Lima. Proyecto de portafolio hecho con **React 19 + TypeScript + Vite + Tailwind CSS v4 + Motion + Zustand**.
 
 > Proyecto independiente, sin afiliación oficial con el negocio. Las fotos son de la carta pública y de reseñas de Google Maps; se reemplazarán con fotos autorizadas por el dueño.
 
